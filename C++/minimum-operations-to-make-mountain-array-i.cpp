@@ -15,9 +15,8 @@ public:
                 if (y - 1 < 0) {
                     cost -= y - 1;
                     y = 1;
-                } else {
-                    max_heap.emplace(y);
                 }
+                max_heap.emplace(y);
                 max_heap.emplace(y);
                 const auto mx = max_heap.top(); max_heap.pop();
                 cost += mx - y;
