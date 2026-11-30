@@ -20,8 +20,7 @@ class Solution(object):
                 if y-1 < 0:
                     cost -= y-1
                     y = 1
-                else:
-                    heapq.heappush(max_heap, -y)
+                heapq.heappush(max_heap, -y)
                 heapq.heappush(max_heap, -y)
                 mx = -heapq.heappop(max_heap)
                 cost += mx-y
