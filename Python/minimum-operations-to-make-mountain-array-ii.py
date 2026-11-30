@@ -28,4 +28,4 @@ class Solution(object):
             return -1
         left = slope_trick(nums)
         right = slope_trick(reversed(nums))
-        return min(nums[i]+left[i][0]+right[~i][0]-min(left[i][1], right[~i][1]) for i in xrange(1, len(nums)-1))
+        return min(left[i][0]+right[~i][0]-(min(left[i][1], right[~i][1])-nums[i]) for i in xrange(1, len(nums)-1))
