@@ -33,7 +33,7 @@ public:
         const auto& right = slope_trick(nums | views::reverse);
         int result = numeric_limits<int>::max();
         for (int i = 1; i + 1 < size(nums); ++i) {
-            result = min(result, nums[i] + left[i].first + right[size(nums) - 1 - i].first - min(left[i].second, right[size(nums) - 1 - i].second));
+            result = min(result, left[i].first + right[size(nums) - 1 - i].first - (min(left[i].second, right[size(nums) - 1 - i].second) - nums[i]));
         }
         return result;
     }
