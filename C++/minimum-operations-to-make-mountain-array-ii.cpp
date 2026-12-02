@@ -1,7 +1,7 @@
 // Time:  O(nlogn)
 // Space: O(n)
 
-// heap, slope trick
+// dp, heap, slope trick
 class Solution {
 public:
     long long minOperations(vector<int>& nums) {
