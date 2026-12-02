@@ -1,7 +1,7 @@
 # Time:  O(k * r^((k-2)/(k-1)) + r * (logr)^(k-2) / ((k-2)! * (k-1)!) + r) = O(r * (logr)^(k-2) / ((k-2)! * (k-1)!))
 # Space: O(r)
 
-# backtracking, pruning, combinatorics
+# backtracking, pruning
 class Solution(object):
     def countKProducts(self, k, l, r):
         def ceil_divide(a, b):
