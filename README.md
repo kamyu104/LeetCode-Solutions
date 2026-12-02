@@ -251,7 +251,7 @@
 4099 | [Minimum Operations to Sort With Locked Indices](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) | [C++](./C++/minimum-operations-to-sort-with-locked-indices.cpp) [Python](./Python/minimum-operations-to-sort-with-locked-indices.py) | _O(nlogn)_ | _O(n)_ | Medium | | Sorted List, Ordered Set, BIT, Fenwick Tree
 4120 | [Count Dominant Elements](https://leetcode.com/problems/count-dominant-elements/) | [C++](./C++/count-dominant-elements.cpp) [Python](./Python/count-dominant-elements.py) | _O(n)_ | _O(1)_ | Easy | | Array
 4125 | [Find the Mirror Exception](https://leetcode.com/problems/find-the-mirror-exception/) | [C++](./C++/find-the-mirror-exception.cpp) [Python](./Python/find-the-mirror-exception.py) | _O(nlogr)_ | _O(1)_ | Easy | | Array
-4127 | [Maximum Billboard Revenue](https://leetcode.com/problems/maximum-billboard-revenue/) | [C++](./C++/maximum-billboard-revenue.cpp) [Python](./Python/maximum-billboard-revenue.py) | _O(n)_ | _O(n)_ | Easy | | Prefix Sum, Two Pointers
+4127 | [Maximum Billboard Revenue](https://leetcode.com/problems/maximum-billboard-revenue/) | [C++](./C++/maximum-billboard-revenue.cpp) [Python](./Python/maximum-billboard-revenue.py) | _O(n)_ | _O(n)_ | Medium | | Prefix Sum, Two Pointers
 4128 | [Weighted Range Sum Queries](https://leetcode.com/problems/weighted-range-sum-queries/) | [C++](./C++/weighted-range-sum-queries.cpp) [Python](./Python/weighted-range-sum-queries.py) | _O(n + qlogn)_ | _O(n)_ | Hard | | BIT, Fenwick Tree
 
 <br/>
