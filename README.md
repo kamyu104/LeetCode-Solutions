@@ -3,7 +3,7 @@
 ![Language](https://img.shields.io/badge/language-Python%20%2F%20Modern%20C++-orange.svg)&nbsp;
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE.md)&nbsp;
 ![Update](https://img.shields.io/badge/update-weekly-green.svg)&nbsp;
-![Progress](https://img.shields.io/badge/progress-4115%20%2F%204115-ff69b4.svg)&nbsp;
+![Progress](https://img.shields.io/badge/progress-4129%20%2F%204129-ff69b4.svg)&nbsp;
 [![SayThanks](https://img.shields.io/badge/say-thanks-ff69f4.svg)](https://saythanks.io/to/kamyu104)&nbsp;
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=kamyu104.leetcode.solutions)
 
@@ -249,6 +249,7 @@
 4088 | [Difference Between Peaks and Valleys](https://leetcode.com/problems/difference-between-peaks-and-valleys/) | [C++](./C++/difference-between-peaks-and-valleys.cpp) [Python](./Python/difference-between-peaks-and-valleys.py) | _O(n)_ | _O(1)_ | Easy || Array
 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [C++](./C++/minimum-value-of-merged-integers.cpp) [Python](./Python/minimum-value-of-merged-integers.py) | _O(nlogr)_ | _O(1)_ | Easy || Array
 4099 | [Minimum Operations to Sort With Locked Indices](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) | [C++](./C++/minimum-operations-to-sort-with-locked-indices.cpp) [Python](./Python/minimum-operations-to-sort-with-locked-indices.py) | _O(nlogn)_ | _O(n)_ | Medium | | Sorted List, Ordered Set, BIT, Fenwick Tree
+4120 | [Count Dominant Elements](https://leetcode.com/problems/count-dominant-elements/) | [C++](./C++/count-dominant-elements.cpp) [Python](./Python/count-dominant-elements.py) | _O(n)_ | _O(1)_ | Easy | | Array
 
 <br/>
 <div align="right">
@@ -504,6 +505,7 @@
 4095 | [Count Frequency Staircase Subarrays II](https://leetcode.com/problems/count-frequency-staircase-subarrays-ii/) |[C++](./C++/count-frequency-staircase-subarrays-ii.cpp)  [Python](./Python/count-frequency-staircase-subarrays-ii.py) | _O(n * sqrt(n))_ | _O(n)_ | Hard         | | Hash Table
 4107 | [Count Valid Suffix Sorts I](https://leetcode.com/problems/count-valid-suffix-sorts-i/) |[C++](./C++/count-valid-suffix-sorts-i.cpp)  [Python](./Python/count-valid-suffix-sorts-i.py) | _O(n)_ | _O(n)_ | Medium         | | Freq Table
 4109 | [Count Valid Suffix Sorts II](https://leetcode.com/problems/count-valid-suffix-sorts-ii/) |[C++](./C++/count-valid-suffix-sorts-ii.cpp)  [Python](./Python/count-valid-suffix-sorts-ii.py) | _O(n + m)_ | _O(n + m)_ | Medium         | | Freq Table, `Z-Function`, Prefix Sum, Two Pointers, Sliding Window
+4116 | [Assign Umbrella on Rainy Days](https://leetcode.com/problems/assign-umbrella-on-rainy-days/) |[C++](./C++/assign-umbrella-on-rainy-days.cpp)  [Python](./Python/assign-umbrella-on-rainy-days.py) | _O(n)_ | _O(1)_ | Easy         | | Freq Table
 
 <br/>
 <div align="right">
@@ -632,6 +634,7 @@
 4078 | [Three Fibonacci Sum](https://leetcode.com/problems/three-fibonacci-sum/) | [C++](./C++/three-fibonacci-sum.cpp) [Python](./Python/three-fibonacci-sum.py) | _O(logn)_ | _O(1)_ | Easy | | Math
 4102 | [Count Valid Substrings I](https://leetcode.com/problems/count-valid-substrings-i/) | [C++](./C++/count-valid-substrings-i.cpp) [Python](./Python/count-valid-substrings-i.py) | _O(n)_ | _O(1)_ | Medium | | Combinatorics
 4115 | [Sum of Compatible Numbers in Range II](https://leetcode.com/problems/sum-of-compatible-numbers-in-range-ii/) | [C++](./C++/sum-of-compatible-numbers-in-range-ii.cpp) [Python](./Python/sum-of-compatible-numbers-in-range-ii.py) | _O(log(n + k))_ | _O(1)_ | Hard | 🔒 | Bitmasks, Combinatorics
+4117 | [Minimum Range After Sum Operations](https://leetcode.com/problems/minimum-range-after-sum-operations/) | [C++](./C++/minimum-range-after-sum-operations.cpp) [Python](./Python/minimum-range-after-sum-operations.py) | _O(1)_ | _O(1)_ | Medium | | Math
 
 <br/>
 <div align="right">
@@ -1065,12 +1068,16 @@
 4072 | [Maximum Alternating Subarray Sum With One Deletion](https://leetcode.com/problems/maximum-alternating-subarray-sum-with-one-deletion/) | [C++](./C++/maximum-alternating-subarray-sum-with-one-deletion.cpp) [Python](./Python/maximum-alternating-subarray-sum-with-one-deletion.py) | _O(n)_ | _O(1)_ | Medium | | DP
 4077 | [Minimize Inversions in a Prefix Tree](https://leetcode.com/problems/minimize-inversions-in-a-prefix-tree/) | [C++](./C++/minimize-inversions-in-a-prefix-tree.cpp) [Python](./Python/minimize-inversions-in-a-prefix-tree.py) | _O(n * l + nlogn)_ | _O(t)_ | Hard | | Trie, Tree DP, Bitmasks, Heap
 4081 | [Prime Subset Selection II](https://leetcode.com/problems/prime-subset-selection-ii/) | [C++](./C++/prime-subset-selection-ii.cpp) [Python](./Python/prime-subset-selection-ii.py) | _O(n + (n / logn) * s)_ | _O(n + (n / logn) * s)_ | Hard | | Number Theory, `Linear Sieve of Eratosthenes`, Knapsack DP, Greedy, Backtracing
-4082 | [Minimum Operations to Stabilize a Binary Tree](https://leetcode.com/problems/minimum-operations-to-stabilize-a-binary-tree/) | [C++](./C++/minimum-operations-to-stabilize-a-binary-tree.cpp) [Python](./Python/minimum-operations-to-stabilize-a-binary-tree.py) | _O(nlogn)_ | _O(n)_ | Hard | 🔒 | Tree dp, Slope Trick, Treap, Heap, Small-to-Large Merging
+4082 | [Minimum Operations to Stabilize a Binary Tree](https://leetcode.com/problems/minimum-operations-to-stabilize-a-binary-tree/) | [C++](./C++/minimum-operations-to-stabilize-a-binary-tree.cpp) [Python](./Python/minimum-operations-to-stabilize-a-binary-tree.py) | _O(nlogn)_ | _O(n)_ | Hard | 🔒 | Tree DP, Slope Trick, Treap, Heap, Small-to-Large Merging
 4104 | [Count Valid Substrings II](https://leetcode.com/problems/count-valid-substrings-ii/) | [C++](./C++/count-valid-substrings-ii.cpp) [Python](./Python/count-valid-substrings-ii.py) | _O(n)_ | _O(1)_ | Medium | | String, DP
 4108 | [Minimum Cost to Make Red Nodes Connected](https://leetcode.com/problems/minimum-cost-to-make-red-nodes-connected/) | [C++](./C++/minimum-cost-to-make-red-nodes-connected.cpp) [Python](./Python/minimum-cost-to-make-red-nodes-connected.py) | _O(n)_ | _O(n)_ | Medium | | DFS, Tree DP
 4110 | [Find the Maximum Length of Valid Subsequence III](https://leetcode.com/problems/find-the-maximum-length-of-valid-subsequence-iii/) | [C++](./C++/find-the-maximum-length-of-valid-subsequence-iii.cpp) [Python](./Python/find-the-maximum-length-of-valid-subsequence-iii.py) | _O(n + k)_ | _O(k)_ | Medium | 🔒 | DP
 4112 | [Maximize Score After Zeroing Subtrees](https://leetcode.com/problems/maximize-score-after-zeroing-subtrees/) | [C++](./C++/maximize-score-after-zeroing-subtrees.cpp) [Python](./Python/maximize-score-after-zeroing-subtrees.py) | _O(n)_ | _O(n)_ | Medium | | Tree DP
 4113 | [Game of Divisible Sums](https://leetcode.com/problems/game-of-divisible-sums/) | [C++](./C++/game-of-divisible-sums.cpp) [Python](./Python/game-of-divisible-sums.py) | _O(n)_ | _O(1)_ | Medium | | DP
+4118 | [Minimum Operations to Make Mountain Array I](https://leetcode.com/problems/minimum-operations-to-make-mountain-array-i/) | [C++](./C++/minimum-operations-to-make-mountain-array-i.cpp) [Python](./Python/minimum-operations-to-make-mountain-array-i.py) | _O(nlogn)_ | _O(n)_ | Medium | | DP, Slope Trick, Heap
+4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [C++](./C++/minimum-set-bits-in-a-valid-integer.cpp) [Python](./Python/minimum-set-bits-in-a-valid-integer.py) | _O(n + rlogr / 64)_ | _O(n + r / 64)_ | Hard | | Prefix Sum, Bitmasks, DP
+4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [C++](./C++/minimum-cost-to-delete-array.cpp) [Python](./Python/minimum-cost-to-delete-array.py) | _O(n)_ | _O(1)_ | Hard | | DP
+4124 | [Minimum Operations to Make Mountain Array II](https://leetcode.com/problems/minimum-operations-to-make-mountain-array-ii/) | [C++](./C++/minimum-operations-to-make-mountain-array-ii.cpp) [Python](./Python/minimum-operations-to-make-mountain-array-ii.py) | _O(nlogn)_ | _O(n)_ | Hard | 🔒 | DP, Slope Trick, Heap
 
 <br/>
 <div align="right">
@@ -1209,6 +1216,7 @@
 4087 | [Maximum Subarray Sum of Fixed Length After at Most K Swaps](https://leetcode.com/problems/maximum-subarray-sum-of-fixed-length-after-at-most-k-swaps/) | [C++](./C++/maximum-subarray-sum-of-fixed-length-after-at-most-k-swaps.cpp) [Python](./Python/maximum-subarray-sum-of-fixed-length-after-at-most-k-swaps.py) | _O(nlogn)_ | _O(n)_ | Medium | 🔒 | Sort, Coordinate Compression, BIT, Fenwick Tree, Binary Search, Greedy, Two Pointers, Sliding window
 4093 | [Maximize Sum After At Most K Digit Rearrangements](https://leetcode.com/problems/maximize-sum-after-at-most-k-digit-rearrangements/) | [C++](./C++/maximize-sum-after-at-most-k-digit-rearrangements.cpp) [Python](./Python/maximize-sum-after-at-most-k-digit-rearrangements.py) | _O(n)_ | _O(n)_ | Medium | | Greedy, Quick Select, Sort
 4098 | [Minimize the Maximum Value of GCD-Connected Array](https://leetcode.com/problems/minimize-the-maximum-value-of-gcd-connected-array/) | [C++](./C++/minimize-the-maximum-value-of-gcd-connected-array.cpp) [Python](./Python/minimize-the-maximum-value-of-gcd-connected-array.py) | precompute: _O(sqrt(r))_<br>runtime: _O(sqrt(n) / logn)_ | _O(sqrt(r))_ | Medium | | Number Theory, `Linear Sieve of Eratosthenes`, Greedy
+4121 | [Minimum Cost to Make All Array Elements Equal](https://leetcode.com/problems/minimum-cost-to-make-all-array-elements-equal/) | [C++](./C++/minimum-cost-to-make-all-array-elements-equal.cpp) [Python](./Python/minimum-cost-to-make-all-array-elements-equal.py) | _O(n)_ | _O(1)_ | Medium | | Greedy
 
 <br/>
 <div align="right">
@@ -1262,6 +1270,7 @@
 3977 | [Minimum Time to Reach Target With Limited Power](https://leetcode.com/problems/minimum-time-to-reach-target-with-limited-power/) | [C++](./C++/minimum-time-to-reach-target-with-limited-power.cpp) [Python](./Python/minimum-time-to-reach-target-with-limited-power.py) | _O((n * p + e * p) * log(n * p))_ | _O(n * p)_ | Hard | | Graph, `Dijkstra's Algorithm`
 4003 | [Minimum Cost Path with Alternating Directions III](https://leetcode.com/problems/minimum-cost-path-with-alternating-directions-iii/) | [C++](./C++/minimum-cost-path-with-alternating-directions-iii.cpp) [Python](./Python/minimum-cost-path-with-alternating-directions-iii.py) | _O((m * n) * log(m * n))_ | _O(m * n)_ | Hard | | Graph, `Dijkstra's Algorithm`
 4085 | [Find Root of a Colored Tree](https://leetcode.com/problems/find-root-of-a-colored-tree/) | [C++](./C++/find-root-of-a-colored-tree.cpp) [Python](./Python/find-root-of-a-colored-tree.py) | _O(n)_ | _O(n)_ | Medium | | Graph
+4122 | [Earliest Signal Activation Times](https://leetcode.com/problems/earliest-signal-activation-times/) | [C++](./C++/earliest-signal-activation-times.cpp) [Python](./Python/earliest-signal-activation-times.py) | _O(n + mlogm)_ | _O(n + m)_ | Medium | | Graph, Heap
 
 <br/>
 <div align="right">
