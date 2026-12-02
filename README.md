@@ -250,6 +250,9 @@
 4097 | [Minimum Value of Merged Integers](https://leetcode.com/problems/minimum-value-of-merged-integers/) | [C++](./C++/minimum-value-of-merged-integers.cpp) [Python](./Python/minimum-value-of-merged-integers.py) | _O(nlogr)_ | _O(1)_ | Easy || Array
 4099 | [Minimum Operations to Sort With Locked Indices](https://leetcode.com/problems/minimum-operations-to-sort-with-locked-indices/) | [C++](./C++/minimum-operations-to-sort-with-locked-indices.cpp) [Python](./Python/minimum-operations-to-sort-with-locked-indices.py) | _O(nlogn)_ | _O(n)_ | Medium | | Sorted List, Ordered Set, BIT, Fenwick Tree
 4120 | [Count Dominant Elements](https://leetcode.com/problems/count-dominant-elements/) | [C++](./C++/count-dominant-elements.cpp) [Python](./Python/count-dominant-elements.py) | _O(n)_ | _O(1)_ | Easy | | Array
+4125 | [Find the Mirror Exception](https://leetcode.com/problems/find-the-mirror-exception/) | [C++](./C++/find-the-mirror-exception.cpp) [Python](./Python/find-the-mirror-exception.py) | _O(nlogr)_ | _O(1)_ | Easy | | Array
+4127 | [Maximum Billboard Revenue](https://leetcode.com/problems/maximum-billboard-revenue/) | [C++](./C++/maximum-billboard-revenue.cpp) [Python](./Python/maximum-billboard-revenue.py) | _O(n)_ | _O(n)_ | Easy | | Prefix Sum, Two Pointers
+4128 | [Weighted Range Sum Queries](https://leetcode.com/problems/weighted-range-sum-queries/) | [C++](./C++/weighted-range-sum-queries.cpp) [Python](./Python/weighted-range-sum-queries.py) | _O(n + qlogn)_ | _O(n)_ | Hard | | BIT, Fenwick Tree
 
 <br/>
 <div align="right">
@@ -635,6 +638,7 @@
 4102 | [Count Valid Substrings I](https://leetcode.com/problems/count-valid-substrings-i/) | [C++](./C++/count-valid-substrings-i.cpp) [Python](./Python/count-valid-substrings-i.py) | _O(n)_ | _O(1)_ | Medium | | Combinatorics
 4115 | [Sum of Compatible Numbers in Range II](https://leetcode.com/problems/sum-of-compatible-numbers-in-range-ii/) | [C++](./C++/sum-of-compatible-numbers-in-range-ii.cpp) [Python](./Python/sum-of-compatible-numbers-in-range-ii.py) | _O(log(n + k))_ | _O(1)_ | Hard | 🔒 | Bitmasks, Combinatorics
 4117 | [Minimum Range After Sum Operations](https://leetcode.com/problems/minimum-range-after-sum-operations/) | [C++](./C++/minimum-range-after-sum-operations.cpp) [Python](./Python/minimum-range-after-sum-operations.py) | _O(1)_ | _O(1)_ | Medium | | Math
+4126 | [Count Valid K-Distance Strings](https://leetcode.com/problems/count-valid-k-distance-strings/) | [C++](./C++/count-valid-k-distance-strings.cpp) [Python](./Python/count-valid-k-distance-strings.py) | _O(logn)_ | _O(1)_ | Medium | | Combinatorics, Fast Exponentiation
 
 <br/>
 <div align="right">
@@ -899,6 +903,7 @@
 3565 | [Sequential Grid Path Cover](https://leetcode.com/problems/sequential-grid-path-cover/) | [C++](./C++/sequential-grid-path-cover.cpp) [Python](./Python/sequential-grid-path-cover.py) | _O(m * n * 3^(m * n))_   | _O(m * n)_        | Medium         | 🔒 | Backtracking
 3669 | [Balanced K-Factor Decomposition](https://leetcode.com/problems/balanced-k-factor-decomposition/) | [C++](./C++/balanced-k-factor-decomposition.cpp) [Python](./Python/balanced-k-factor-decomposition.py) | precompute: _O(rlogr)_<br>runtime: _O(k * (logn)^(k - 1))_   | _O(rlogr)_        | Medium         | | Backtracking, Number Theory
 3955 | [Valid Binary Strings With Cost Limit](https://leetcode.com/problems/valid-binary-strings-with-cost-limit/) | [C++](./C++/valid-binary-strings-with-cost-limit.cpp) [Python](./Python/valid-binary-strings-with-cost-limit.py) | _O(n * 2^n)_   | _O(n)_        | Medium         | | Backtracking, Bitmasks
+4129 | [Count K-Products in Range](https://leetcode.com/problems/count-k-products-in-range/) | [C++](./C++/count-k-products-in-range.cpp) [Python](./Python/count-k-products-in-range.py) | _O(r * (logr)^(k-2) / ((k-2)! * (k-1)!))_   | _O(r)_        | Hard         | 🔒 | Backtracking, Pruning
 
 <br/>
 <div align="right">
