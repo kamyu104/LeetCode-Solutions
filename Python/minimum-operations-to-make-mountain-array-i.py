@@ -4,7 +4,7 @@
 import heapq
 
 
-# heap, slope trick
+# dp, heap, slope trick
 class Solution(object):
     def minOperations(self, nums):
         """
