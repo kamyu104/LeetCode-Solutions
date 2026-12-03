@@ -20,9 +20,11 @@ class Solution(object):
                 mn = (mn//curr)*(curr+cnt)
                 curr += 1
 
-        total = reduce(lambda accu, x: accu*x, xrange(1, k+1), 1)
-        if total > r:
-            return 0
+        total = 1
+        for i in xrange(2, k+1):
+            total *= i
+            if total > r:
+                return 0
         l = max(l, total)
         lookup = bytearray(r-l+1)
         backtracking(1, 2, k-1)
