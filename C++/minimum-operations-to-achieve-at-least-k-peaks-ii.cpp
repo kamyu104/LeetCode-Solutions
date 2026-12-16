@@ -22,13 +22,12 @@ public:
             for (int j = 0; j < k; ++j) {
                 const auto& x = (i + 2 * j + 1) % size(nums);
                 for (const auto& y : {((x - 1) + size(nums)) % size(nums), (x + 1) % size(nums)}) {
-                    tie(a, b) = pair(b, max(b, a + max((nums[y] + 1) - nums[x], 0)));
+                    tie(a, b) = pair(b, b + max(max((nums[y] + 1) - nums[x], 0) - (b - a), 0));
                 }
                 curr.emplace_back(b);
             }
             dp.emplace_back(move(curr));
         }
-
         int result = numeric_limits<int>::max();
         for (int i = 0; i < min(static_cast<int>(size(nums)), 2 * k + 1); ++i) {
             vector<int> dp2 = dp[i];
