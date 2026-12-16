@@ -19,7 +19,7 @@ public:
         }
         int result = 1;
         for (int l = 1; 2 * l <= size(nums); ++l) {
-            const auto& remain = size(nums) - 2 * l;
+            const int remain = size(nums) - 2 * l;
             for (int i = 0; i <= remain; ++i) {
                 left[i] = (i - 1 >= 0 ? left[i - 1] : 0) | (left[i] << nums[(l - 1) + i]);
                 right[i] = (i - 1 >= 0 ? right[i - 1] : 0) | (right[i] << nums[size(nums) - (l + i)]);
@@ -30,8 +30,8 @@ public:
                     break;
                 }
             }
-            for (int i = 0; i < remain; ++i) {
-                if ((left[i] & right[remain - 1 - i]).any()) {
+            for (int i = 0; i <= remain - 1; ++i) {
+                if ((left[i] & right[(remain - 1) - i]).any()) {
                     result = 2 * l + 1;
                     break;
                 }
