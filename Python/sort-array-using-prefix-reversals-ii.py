@@ -1,4 +1,4 @@
-# Time: O(E * (n + logE)) = O(E * (n + logV)) = O(n! * m * (n + log(n!))) = O(n! * m * (n + nlogn)) = O(n! * m * nlogn), n = len(nums), m = len(pre) <= n, V = n!, E = V * m = n! * m
+# Time:  O(E * (n + logE)) = O(E * (n + logV)) = O(n! * m * (n + log(n!))) = O(n! * m * (n + nlogn)) = O(n! * m * nlogn), n = len(nums), m = len(pre) <= n, V = n!, E = V * m = n! * m
 # Space: O((V + E) * n) = O(E * n) = O(n! * m * n)
 
 import heapq
