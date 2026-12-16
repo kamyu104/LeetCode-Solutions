@@ -10,14 +10,14 @@ class Solution(object):
             return 0
         dp = []
         for i in xrange(len(nums)):
-            a = b = 0
-            curr = [b]
+            prev = curr = 0
+            tmp = [curr]
             for j in xrange(k):
                 x = (i+2*j+1)%len(nums)
                 for y in ((x-1)%len(nums), (x+1)%len(nums)):
-                    a, b = b, b+max(max((nums[y]+1)-nums[x], 0)-(b-a), 0)
-                curr.append(b)
-            dp.append(curr)
+                    prev, curr = curr, curr+max(max((nums[y]+1)-nums[x], 0)-(curr-prev), 0)
+                tmp.append(curr)
+            dp.append(tmp)
         result = float("inf")
         for i in xrange(min(len(nums), 2*k+1)):
             dp2 = dp[i][:]
