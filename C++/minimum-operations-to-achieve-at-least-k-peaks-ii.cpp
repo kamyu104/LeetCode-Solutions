@@ -17,16 +17,16 @@ public:
         }
         vector<vector<int>> dp;
         for (int i = 0; i < size(nums); ++i) {
-            int a = 0, b = 0;
-            vector<int> curr = {b};
+            int prev = 0, curr = 0;
+            vector<int> tmp = {curr};
             for (int j = 0; j < k; ++j) {
                 const auto& x = (i + 2 * j + 1) % size(nums);
                 for (const auto& y : {((x - 1) + size(nums)) % size(nums), (x + 1) % size(nums)}) {
-                    tie(a, b) = pair(b, b + max(max((nums[y] + 1) - nums[x], 0) - (b - a), 0));
+                    tie(prev, curr) = pair(curr, curr + max(max((nums[y] + 1) - nums[x], 0) - (curr - prev), 0));
                 }
-                curr.emplace_back(b);
+                tmp.emplace_back(curr);
             }
-            dp.emplace_back(move(curr));
+            dp.emplace_back(move(tmp));
         }
         int result = numeric_limits<int>::max();
         for (int i = 0; i < min(static_cast<int>(size(nums)), 2 * k + 1); ++i) {
