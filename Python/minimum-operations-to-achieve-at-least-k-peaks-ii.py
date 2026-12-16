@@ -15,7 +15,7 @@ class Solution(object):
             for j in xrange(k):
                 x = (i+2*j+1)%len(nums)
                 for y in ((x-1)%len(nums), (x+1)%len(nums)):
-                    a, b = b, max(b, a+max((nums[y]+1)-nums[x], 0))
+                    a, b = b, b+max(max((nums[y]+1)-nums[x], 0)-(b-a), 0)
                 curr.append(b)
             dp.append(curr)
         result = float("inf")
