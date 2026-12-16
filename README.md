@@ -3,7 +3,7 @@
 ![Language](https://img.shields.io/badge/language-Python%20%2F%20Modern%20C++-orange.svg)&nbsp;
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE.md)&nbsp;
 ![Update](https://img.shields.io/badge/update-weekly-green.svg)&nbsp;
-![Progress](https://img.shields.io/badge/progress-4129%20%2F%204129-ff69b4.svg)&nbsp;
+![Progress](https://img.shields.io/badge/progress-4138%20%2F%204138-ff69b4.svg)&nbsp;
 [![SayThanks](https://img.shields.io/badge/say-thanks-ff69f4.svg)](https://saythanks.io/to/kamyu104)&nbsp;
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=kamyu104.leetcode.solutions)
 
@@ -253,6 +253,7 @@
 4125 | [Find the Mirror Exception](https://leetcode.com/problems/find-the-mirror-exception/) | [C++](./C++/find-the-mirror-exception.cpp) [Python](./Python/find-the-mirror-exception.py) | _O(nlogr)_ | _O(1)_ | Easy | | Array
 4127 | [Maximum Billboard Revenue](https://leetcode.com/problems/maximum-billboard-revenue/) | [C++](./C++/maximum-billboard-revenue.cpp) [Python](./Python/maximum-billboard-revenue.py) | _O(n)_ | _O(n)_ | Medium | | Prefix Sum, Two Pointers
 4128 | [Weighted Range Sum Queries](https://leetcode.com/problems/weighted-range-sum-queries/) | [C++](./C++/weighted-range-sum-queries.cpp) [Python](./Python/weighted-range-sum-queries.py) | _O(n + qlogn)_ | _O(n)_ | Hard | | BIT, Fenwick Tree
+4136 | [Minimum Operations to Make Array Palindromic](https://leetcode.com/problems/minimum-operations-to-make-array-palindromic/) | [C++](./C++/minimum-operations-to-make-array-palindromic.cpp) [Python](./Python/minimum-operations-to-make-array-palindromic.py) | _O(n)_ | _O(n)_ | Medium | | Coordinate Compression, Union Find
 
 <br/>
 <div align="right">
@@ -317,6 +318,7 @@
 4071 | [Minimum Rotations to Dial a Number II](https://leetcode.com/problems/minimum-rotations-to-dial-a-number-ii/) | [C++](./C++/minimum-rotations-to-dial-a-number-ii.cpp) [Python](./Python/minimum-rotations-to-dial-a-number-ii.py) | _O(n)_ | _O(1)_ | Medium | | String
 4105 | [Repeated String Match II](https://leetcode.com/problems/repeated-string-match-ii/) | [C++](./C++/repeated-string-match-ii.cpp) [Python](./Python/repeated-string-match-ii.py) | _O(n + m)_ | _O(n + m)_ | Hard | | `KMP Algorithm`, `Fine and Wilf's Theorem`
 4106 | [Find Mismatched Segments Between Two Strings](https://leetcode.com/problems/find-mismatched-segments-between-two-strings/) | [C++](./C++/find-mismatched-segments-between-two-strings.cpp) [Python](./Python/find-mismatched-segments-between-two-strings.py) | _O(n)_ | _O(1)_ | Medium | | String
+4131 | [Decrypt the Message](https://leetcode.com/problems/decrypt-the-message/) | [C++](./C++/decrypt-the-message.cpp) [Python](./Python/decrypt-the-message.py) | _O(n)_ | _O(1)_ | Medium | | String
 
 <br/>
 <div align="right">
@@ -639,6 +641,7 @@
 4115 | [Sum of Compatible Numbers in Range II](https://leetcode.com/problems/sum-of-compatible-numbers-in-range-ii/) | [C++](./C++/sum-of-compatible-numbers-in-range-ii.cpp) [Python](./Python/sum-of-compatible-numbers-in-range-ii.py) | _O(log(n + k))_ | _O(1)_ | Hard | 🔒 | Bitmasks, Combinatorics
 4117 | [Minimum Range After Sum Operations](https://leetcode.com/problems/minimum-range-after-sum-operations/) | [C++](./C++/minimum-range-after-sum-operations.cpp) [Python](./Python/minimum-range-after-sum-operations.py) | _O(1)_ | _O(1)_ | Medium | | Math
 4126 | [Count Valid K-Distance Strings](https://leetcode.com/problems/count-valid-k-distance-strings/) | [C++](./C++/count-valid-k-distance-strings.cpp) [Python](./Python/count-valid-k-distance-strings.py) | _O(logn)_ | _O(1)_ | Medium | | Combinatorics, Fast Exponentiation
+4130 | [Time Needed to Receive Candy](https://leetcode.com/problems/time-needed-to-receive-candy/) | [C++](./C++/time-needed-to-receive-candy.cpp) [Python](./Python/time-needed-to-receive-candy.py) | _O(1)_ | _O(1)_ | Medium | | Math
 
 <br/>
 <div align="right">
@@ -865,6 +868,7 @@
 3923 | [Minimum Generations to Target Point](https://leetcode.com/problems/minimum-generations-to-target-point/)| [C++](./C++/minimum-generations-to-target-point.cpp) [Python](./Python/minimum-generations-to-target-point.py)| _O(7^6)_ | _O(7^3)_ | Medium | | BFS |
 3991 | [Sort Array Using Prefix Reversals](https://leetcode.com/problems/sort-array-using-prefix-reversals/)| [C++](./C++/sort-array-using-prefix-reversals.cpp) [Python](./Python/sort-array-using-prefix-reversals.py)| _O(n! * n * m)_ | _O(n! * n)_ | Medium | 🔒 | BFS, Bi-BFS |
 4047 | [Minimum Operations to Make XOR of All Elements Zero](https://leetcode.com/problems/minimum-operations-to-make-xor-of-all-elements-zero/)| [C++](./C++/minimum-operations-to-make-xor-of-all-elements-zero.cpp) [Python](./Python/minimum-operations-to-make-xor-of-all-elements-zero.py)| _O(n + r * d)_ | _O(r + d)_ | Hard | 🔒 | BFS, Bi-BFS |
+4135 | [Minimum Steps to Target Cell](https://leetcode.com/problems/minimum-steps-to-target-cell/)| [C++](./C++/minimum-steps-to-target-cell.cpp) [Python](./Python/minimum-steps-to-target-cell.py)| _O(m * n)_ | _O(m * n)_ | Medium | | BFS |
 
 <br/>
 <div align="right">
@@ -1083,6 +1087,8 @@
 4119 | [Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | [C++](./C++/minimum-set-bits-in-a-valid-integer.cpp) [Python](./Python/minimum-set-bits-in-a-valid-integer.py) | _O(n + rlogr / 64)_ | _O(n + r / 64)_ | Hard | | Prefix Sum, Bitmasks, DP
 4123 | [Minimum Cost to Delete Array](https://leetcode.com/problems/minimum-cost-to-delete-array/) | [C++](./C++/minimum-cost-to-delete-array.cpp) [Python](./Python/minimum-cost-to-delete-array.py) | _O(n)_ | _O(1)_ | Hard | | DP
 4124 | [Minimum Operations to Make Mountain Array II](https://leetcode.com/problems/minimum-operations-to-make-mountain-array-ii/) | [C++](./C++/minimum-operations-to-make-mountain-array-ii.cpp) [Python](./Python/minimum-operations-to-make-mountain-array-ii.py) | _O(nlogn)_ | _O(n)_ | Hard | 🔒 | DP, Slope Trick, Heap
+4133 | [Longest Mirror Subsequence](https://leetcode.com/problems/longest-mirror-subsequence/) | [C++](./C++/longest-mirror-subsequence.cpp) [Python](./Python/longest-mirror-subsequence.py) | _O(n^3 * r / 64)_ | _O(n^2 * r / 64)_ | Hard | | Prefix Sum, DP, Bitmasks
+4138 | [Minimum Operations to Achieve at Least K Peaks II](https://leetcode.com/problems/minimum-operations-to-achieve-at-least-k-peaks-ii/) | [C++](./C++/minimum-operations-to-achieve-at-least-k-peaks-ii.cpp) [Python](./Python/minimum-operations-to-achieve-at-least-k-peaks-ii.py) | _O(n * k^3)_ | _O(n * k)_ | Hard | 🔒 | DP
 
 <br/>
 <div align="right">
@@ -1276,6 +1282,7 @@
 4003 | [Minimum Cost Path with Alternating Directions III](https://leetcode.com/problems/minimum-cost-path-with-alternating-directions-iii/) | [C++](./C++/minimum-cost-path-with-alternating-directions-iii.cpp) [Python](./Python/minimum-cost-path-with-alternating-directions-iii.py) | _O((m * n) * log(m * n))_ | _O(m * n)_ | Hard | | Graph, `Dijkstra's Algorithm`
 4085 | [Find Root of a Colored Tree](https://leetcode.com/problems/find-root-of-a-colored-tree/) | [C++](./C++/find-root-of-a-colored-tree.cpp) [Python](./Python/find-root-of-a-colored-tree.py) | _O(n)_ | _O(n)_ | Medium | | Graph
 4122 | [Earliest Signal Activation Times](https://leetcode.com/problems/earliest-signal-activation-times/) | [C++](./C++/earliest-signal-activation-times.cpp) [Python](./Python/earliest-signal-activation-times.py) | _O(n + mlogm)_ | _O(n + m)_ | Medium | | Graph, Heap
+4137 | [Sort Array Using Prefix Reversals II](https://leetcode.com/problems/sort-array-using-prefix-reversals-ii/) | [C++](./C++/sort-array-using-prefix-reversals-ii.cpp) [Python](./Python/sort-array-using-prefix-reversals-ii.py) | _O(n! * m * nlogn)_ | _O(n! * m * n)_ | Hard | | Graph, `Dijkstra's Algorithm`
 
 <br/>
 <div align="right">
@@ -1325,6 +1332,7 @@
 4008 | [Minimum Initial Strength to Defeat All Monsters](https://leetcode.com/problems/minimum-initial-strength-to-defeat-all-monsters/) | [C++](./C++/minimum-initial-strength-to-defeat-all-monsters.cpp) [Python](./Python/minimum-initial-strength-to-defeat-all-monsters.py) | _O(n)_ | _O(n)_ | Medium | | Line Sweep, Difference Array, Backward Simulation
 4084 | [Last Visited Cell in a Directional Grid](https://leetcode.com/problems/last-visited-cell-in-a-directional-grid/) | [C++](./C++/last-visited-cell-in-a-directional-grid.cpp) [Python](./Python/last-visited-cell-in-a-directional-grid.py) | _O(n)_ | _O(1)_ | Medium | | Simulation
 4096 | [Simulate Bomb Explosions and Falling Boxes](https://leetcode.com/problems/simulate-bomb-explosions-and-falling-boxes/) | [C++](./C++/simulate-bomb-explosions-and-falling-boxes.cpp) [Python](./Python/simulate-bomb-explosions-and-falling-boxes.py) | _O(m^2 * n)_ | _O(m * n)_ | Medium | 🔒 | Simulation
+4134 | [K-Step Array Simulation](https://leetcode.com/problems/k-step-array-simulation/) | [C++](./C++/k-step-array-simulation.cpp) [Python](./Python/k-step-array-simulation.py) | _O(n)_ | _O(1)_ | Easy | | Simulation, Invariant
 
 <br/>
 <div align="right">
@@ -1345,6 +1353,7 @@
 3876 | [Construct Uniform Parity Array II](https://leetcode.com/problems/construct-uniform-parity-array-ii/) | [C++](./C++/construct-uniform-parity-array-ii.cpp) [Python](./Python/construct-uniform-parity-array-ii.py) | _O(n)_ | _O(1)_ | Medium | | Constructive Algorithms |
 3988 | [Create Grid With Exactly K Paths I](https://leetcode.com/problems/create-grid-with-exactly-k-paths-i/) | [C++](./C++/create-grid-with-exactly-k-paths-i.cpp) [Python](./Python/create-grid-with-exactly-k-paths-i.py) | _O(m * n)_ | _O(1)_ | Medium | | Constructive Algorithms |
 3990 | [Create Grid With Exactly K Paths II](https://leetcode.com/problems/create-grid-with-exactly-k-paths-ii/) | [C++](./C++/create-grid-with-exactly-k-paths-ii.cpp) [Python](./Python/create-grid-with-exactly-k-paths-ii.py) | _O((logk)^2)_ | _O(1)_ | Hard | 🔒 | Constructive Algorithms |
+4132 | [Valid Prefix Sum Rearrangement](https://leetcode.com/problems/valid-prefix-sum-rearrangement/) | [C++](./C++/valid-prefix-sum-rearrangement.cpp) [Python](./Python/valid-prefix-sum-rearrangement.py) | _O(n)_ | _O(1)_ | Medium | | Constructive Algorithms |
 
 <br/>
 <div align="right">
