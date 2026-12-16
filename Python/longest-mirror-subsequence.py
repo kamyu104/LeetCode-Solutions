@@ -20,7 +20,7 @@ class Solution(object):
                 right[i] = (right[i-1] if i-1 >= 0 else 0)|(right[i]<<nums[-(l+i)])
             if any(left[i]&right[remain-i] for i in xrange(remain+1)):
                 result = 2*l
-            if any(left[i]&right[remain-1-i] for i in xrange(remain)):
+            if any(left[i]&right[(remain-1)-i] for i in xrange(remain)):
                 result = 2*l+1
         return result
 
