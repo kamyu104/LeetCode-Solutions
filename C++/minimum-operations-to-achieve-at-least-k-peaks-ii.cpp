@@ -5,6 +5,8 @@
 class Solution {
 public:
     int minOperations(vector<int>& nums, int k) {
+        static const auto& INF = numeric_limits<int>::max();
+
         if (2 * k > size(nums)) {
             return -1;
         }
@@ -14,6 +16,23 @@ public:
         }
         if (total >= k) {
             return 0;
+        }
+        if (2 * k == size(nums)) {  // Time: O(n), Space: O(1), optional to speed up performance
+            const auto& cost = [&](int i, int p) {
+                return max((i % 2 == p ? nums[(i + 1) % size(nums)] - nums[i] : nums[i] - nums[(i + 1) % size(nums)]) + 1, 0);
+            };
+            const auto& f = [&](int l, int r, int p) {
+                int prev = 0, curr = 0;
+                for (int i = l; i < r; ++i) {
+                    tie(prev, curr) = pair(curr, curr + max(cost(i, p) - (curr - prev), 0));
+                }
+                return curr;
+            };
+            int result = INF;
+            for (int p = 0; p < 2; ++p) {
+                result = min(result, max(f(0, size(nums) - 1, p), f(1, size(nums) - 2, p) + cost(size(nums) - 1, p)));
+            }
+            return result;
         }
         vector<vector<int>> dp;
         for (int i = 0; i < size(nums); ++i) {
@@ -28,7 +47,7 @@ public:
             }
             dp.emplace_back(move(tmp));
         }
-        int result = numeric_limits<int>::max();
+        int result = INF;
         for (int i = 0; i < min(static_cast<int>(size(nums)), 2 * k + 1); ++i) {
             vector<int> dp2 = dp[i];
             for (int j = i + 1; j < i + size(nums) - 2 * k; ++j) {
