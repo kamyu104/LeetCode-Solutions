@@ -8,6 +8,18 @@ class Solution(object):
             return -1
         if sum(nums[i-1] < nums[i] > nums[(i+1)%len(nums)] for i in xrange(len(nums))) >= k:
             return 0
+        if 2*k == len(nums):  # Time: O(n), Space: O(1), optional to speed up performance
+            def cost(i, p):
+                return max((nums[(i+1)%len(nums)]-nums[i] if i%2 == p else nums[i]-nums[(i+1)%len(nums)])+1, 0)
+
+            def f(l, r, p):
+                prev = curr = 0
+                for i in xrange(l, r):
+                    prev, curr = curr, curr+max(cost(i, p)-(curr-prev), 0)
+                return curr
+
+            return min(max(f(0, len(nums)-1, p), f(1, len(nums)-2, p)+cost(len(nums)-1, p)) for p in xrange(2))
+
         dp = []
         for i in xrange(len(nums)):
             prev = curr = 0
