@@ -40,10 +40,10 @@ public:
                 const auto& p = arr[i], &q = arr[(i + 1) % size(arr)];
                 nxt[p] = q; prv[q] = p;
             }
-            int t = (size(arr) - 1) / 2;
-            int ptr = arr[t];
+            int l = (size(arr) - 1) / 2;
+            int ptr = arr[l];
             for (int d = 25; d >= c; --d) {
-                if (t) {
+                if (l) {
                     lookup[c][d] = events[nxt[ptr]].first != events[ptr].first ? events[ptr].first : -1;
                 }
                 if (first[d] == -1) {
@@ -59,7 +59,7 @@ public:
                     prv[nxt[w]] = prv[w];
                     nxt[w] = prv[w] = -1;
                 }
-                --t;
+                --l;
             }
         }
         vector<int> result;
