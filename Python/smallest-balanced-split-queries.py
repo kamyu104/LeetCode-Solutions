@@ -21,8 +21,8 @@ class Solution(object):
             if last[ord(x)-ord('a')] == i:
                 events.append((i, ord(x)-ord('a')))
         node = [[] for _ in xrange(26)] 
-        for j, (_, x) in enumerate(events):
-            node[x].append(j)
+        for i, (_, x) in enumerate(events):
+            node[x].append(i)
         lookup = [[0]*26 for _ in xrange(26)] 
         for c in xrange(26):
             arr = [len(events)]+[i for i in xrange(len(events)) if events[i][1] >= c]
