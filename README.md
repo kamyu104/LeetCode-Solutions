@@ -1093,7 +1093,7 @@
 4124 | [Minimum Operations to Make Mountain Array II](https://leetcode.com/problems/minimum-operations-to-make-mountain-array-ii/) | [C++](./C++/minimum-operations-to-make-mountain-array-ii.cpp) [Python](./Python/minimum-operations-to-make-mountain-array-ii.py) | _O(nlogn)_ | _O(n)_ | Hard | 🔒 | DP, Slope Trick, Heap
 4133 | [Longest Mirror Subsequence](https://leetcode.com/problems/longest-mirror-subsequence/) | [C++](./C++/longest-mirror-subsequence.cpp) [Python](./Python/longest-mirror-subsequence.py) | _O(n^3 * r / 64)_ | _O(n^2 * r / 64)_ | Hard | | Prefix Sum, DP, Bitmasks
 4138 | [Minimum Operations to Achieve at Least K Peaks II](https://leetcode.com/problems/minimum-operations-to-achieve-at-least-k-peaks-ii/) | [C++](./C++/minimum-operations-to-achieve-at-least-k-peaks-ii.cpp) [Python](./Python/minimum-operations-to-achieve-at-least-k-peaks-ii.py) | _O(n * k^3)_ | _O(n * k)_ | Hard | 🔒 | DP
-4141 | [Longest Subsequence With Prime Differences II](https://leetcode.com/problems/longest-subsequence-with-prime-differences-ii/) | [C++](./C++/longest-subsequence-with-prime-differences-ii.cpp) [Python](./Python/longest-subsequence-with-prime-differences-ii.py) | precompute: _O(MAX_NUM)_<br>runtime: _O(log(MAX_NUM) + n * min(d, r / logr))_ | _O(MAX_NUM)_ | Medium | | DP
+4141 | [Longest Subsequence With Prime Differences II](https://leetcode.com/problems/longest-subsequence-with-prime-differences-ii/) | [C++](./C++/longest-subsequence-with-prime-differences-ii.cpp) [Python](./Python/longest-subsequence-with-prime-differences-ii.py) | precompute: _O(MAX_NUM)_<br>runtime: _O(log(MAX_NUM) + n * min(d, r / logr))_ | _O(MAX_NUM)_ | Medium | | Number Theory, `Linear Sieve of Eratosthenes`, Binary Search, DP
 
 <br/>
 <div align="right">
