@@ -3,7 +3,7 @@
 ![Language](https://img.shields.io/badge/language-Python%20%2F%20Modern%20C++-orange.svg)&nbsp;
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE.md)&nbsp;
 ![Update](https://img.shields.io/badge/update-weekly-green.svg)&nbsp;
-![Progress](https://img.shields.io/badge/progress-4138%20%2F%204138-ff69b4.svg)&nbsp;
+![Progress](https://img.shields.io/badge/progress-4143%20%2F%204143-ff69b4.svg)&nbsp;
 [![SayThanks](https://img.shields.io/badge/say-thanks-ff69f4.svg)](https://saythanks.io/to/kamyu104)&nbsp;
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=kamyu104.leetcode.solutions)
 
@@ -511,6 +511,8 @@
 4107 | [Count Valid Suffix Sorts I](https://leetcode.com/problems/count-valid-suffix-sorts-i/) |[C++](./C++/count-valid-suffix-sorts-i.cpp)  [Python](./Python/count-valid-suffix-sorts-i.py) | _O(n)_ | _O(n)_ | Medium         | | Freq Table
 4109 | [Count Valid Suffix Sorts II](https://leetcode.com/problems/count-valid-suffix-sorts-ii/) |[C++](./C++/count-valid-suffix-sorts-ii.cpp)  [Python](./Python/count-valid-suffix-sorts-ii.py) | _O(n + m)_ | _O(n + m)_ | Medium         | | Freq Table, `Z-Function`, Prefix Sum, Two Pointers, Sliding Window
 4116 | [Assign Umbrella on Rainy Days](https://leetcode.com/problems/assign-umbrella-on-rainy-days/) |[C++](./C++/assign-umbrella-on-rainy-days.cpp)  [Python](./Python/assign-umbrella-on-rainy-days.py) | _O(n)_ | _O(1)_ | Easy         | | Freq Table
+4140 | [Count Pairs With Equal Digit Sum and Index Gap](https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/) |[C++](./C++/count-pairs-with-equal-digit-sum-and-index-gap.cpp)  [Python](./Python/count-pairs-with-equal-digit-sum-and-index-gap.py) | _O(n)_ | _O(1)_ | Easy         | | Freq Table
+4142 | [Smallest Balanced Split Queries](https://leetcode.com/problems/smallest-balanced-split-queries/) |[C++](./C++/smallest-balanced-split-queries.cpp)  [Python](./Python/smallest-balanced-split-queries.py) | _O(n + 26^2 + q)_ | _O(26^2)_ | Hard         | | Hash Table, Doubly Linked List, Precompute
 
 <br/>
 <div align="right">
@@ -642,6 +644,8 @@
 4117 | [Minimum Range After Sum Operations](https://leetcode.com/problems/minimum-range-after-sum-operations/) | [C++](./C++/minimum-range-after-sum-operations.cpp) [Python](./Python/minimum-range-after-sum-operations.py) | _O(1)_ | _O(1)_ | Medium | | Math
 4126 | [Count Valid K-Distance Strings](https://leetcode.com/problems/count-valid-k-distance-strings/) | [C++](./C++/count-valid-k-distance-strings.cpp) [Python](./Python/count-valid-k-distance-strings.py) | _O(logn)_ | _O(1)_ | Medium | | Combinatorics, Fast Exponentiation
 4130 | [Time Needed to Receive Candy](https://leetcode.com/problems/time-needed-to-receive-candy/) | [C++](./C++/time-needed-to-receive-candy.cpp) [Python](./Python/time-needed-to-receive-candy.py) | _O(1)_ | _O(1)_ | Medium | | Math
+4143 | [Minimum Moves to Reach Target With a Pawn](https://leetcode.com/problems/minimum-moves-to-reach-target-with-a-pawn/) | [C++](./C++/minimum-moves-to-reach-target-with-a-pawn.cpp) [Python](./Python/minimum-moves-to-reach-target-with-a-pawn.py) | _O(1)_ | _O(1)_ | Hard | 🔒 | Case Works
+
 
 <br/>
 <div align="right">
@@ -1089,6 +1093,7 @@
 4124 | [Minimum Operations to Make Mountain Array II](https://leetcode.com/problems/minimum-operations-to-make-mountain-array-ii/) | [C++](./C++/minimum-operations-to-make-mountain-array-ii.cpp) [Python](./Python/minimum-operations-to-make-mountain-array-ii.py) | _O(nlogn)_ | _O(n)_ | Hard | 🔒 | DP, Slope Trick, Heap
 4133 | [Longest Mirror Subsequence](https://leetcode.com/problems/longest-mirror-subsequence/) | [C++](./C++/longest-mirror-subsequence.cpp) [Python](./Python/longest-mirror-subsequence.py) | _O(n^3 * r / 64)_ | _O(n^2 * r / 64)_ | Hard | | Prefix Sum, DP, Bitmasks
 4138 | [Minimum Operations to Achieve at Least K Peaks II](https://leetcode.com/problems/minimum-operations-to-achieve-at-least-k-peaks-ii/) | [C++](./C++/minimum-operations-to-achieve-at-least-k-peaks-ii.cpp) [Python](./Python/minimum-operations-to-achieve-at-least-k-peaks-ii.py) | _O(n * k^3)_ | _O(n * k)_ | Hard | 🔒 | DP
+4141 | [Longest Subsequence With Prime Differences II](https://leetcode.com/problems/longest-subsequence-with-prime-differences-ii/) | [C++](./C++/longest-subsequence-with-prime-differences-ii.cpp) [Python](./Python/longest-subsequence-with-prime-differences-ii.py) | precompute: _O(MAX_NUM)_<br>runtime: _O(log(MAX_NUM) + n * min(d, r / logr))_ | _O(MAX_NUM)_ | Medium | | DP
 
 <br/>
 <div align="right">
@@ -1354,6 +1359,7 @@
 3988 | [Create Grid With Exactly K Paths I](https://leetcode.com/problems/create-grid-with-exactly-k-paths-i/) | [C++](./C++/create-grid-with-exactly-k-paths-i.cpp) [Python](./Python/create-grid-with-exactly-k-paths-i.py) | _O(m * n)_ | _O(1)_ | Medium | | Constructive Algorithms |
 3990 | [Create Grid With Exactly K Paths II](https://leetcode.com/problems/create-grid-with-exactly-k-paths-ii/) | [C++](./C++/create-grid-with-exactly-k-paths-ii.cpp) [Python](./Python/create-grid-with-exactly-k-paths-ii.py) | _O((logk)^2)_ | _O(1)_ | Hard | 🔒 | Constructive Algorithms |
 4132 | [Valid Prefix Sum Rearrangement](https://leetcode.com/problems/valid-prefix-sum-rearrangement/) | [C++](./C++/valid-prefix-sum-rearrangement.cpp) [Python](./Python/valid-prefix-sum-rearrangement.py) | _O(n)_ | _O(1)_ | Medium | | Constructive Algorithms |
+4139 | [Longest Subsequence With Prime Differences I](https://leetcode.com/problems/longest-subsequence-with-prime-differences-i/) | [C++](./C++/longest-subsequence-with-prime-differences-i.cpp) [Python](./Python/longest-subsequence-with-prime-differences-i.py) | _O(1)_ | _O(1)_ | Easy | | Constructive Algorithms |
 
 <br/>
 <div align="right">
