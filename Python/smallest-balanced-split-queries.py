@@ -30,15 +30,15 @@ class Solution(object):
             for i in xrange(len(arr)):
                 nxt[arr[i]], prv[arr[(i+1)%len(arr)]] = arr[(i+1)%len(arr)], arr[i]
             l = (len(arr)-1)//2
-            ptr = arr[l]
+            curr = arr[l]
             for d in reversed(xrange(c, 26)):
                 if l:
-                    lookup[c][d] = events[ptr][0] if events[nxt[ptr]][0] != events[ptr][0] else -1
+                    lookup[c][d] = events[curr][0] if events[nxt[curr]][0] != events[curr][0] else -1
                 if first[d] == -1:
                     continue
                 u, v = node[d]
-                k = (u <= ptr)+(v <= ptr)
-                ptr = nxt[ptr] if k == 2 else prv[ptr] if k == 0 or ptr == u else ptr
+                k = (u <= curr)+(v <= curr)
+                curr = nxt[curr] if k == 2 else prv[curr] if k == 0 or curr == u else curr
                 for w in (u, v):
                     nxt[prv[w]], prv[nxt[w]] = nxt[w], prv[w]
                     nxt[w] = prv[w] = -1
