@@ -52,8 +52,8 @@ public:
                 const auto& u = node[d][0], &v = node[d][1];
                 const auto& k = (u <= curr) + (v <= curr);
                 curr = k == 2 ? nxt[curr]
-                    : k == 0 || curr == u ? prv[curr]
-                    : curr;
+                     : k == 0 || curr == u ? prv[curr]
+                     : curr;
                 for (const auto& w : {u, v}) {
                     nxt[prv[w]] = nxt[w];
                     prv[nxt[w]] = prv[w];
