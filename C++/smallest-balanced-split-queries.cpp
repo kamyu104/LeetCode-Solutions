@@ -41,19 +41,19 @@ public:
                 nxt[p] = q; prv[q] = p;
             }
             int l = (size(arr) - 1) / 2;
-            int ptr = arr[l];
+            int curr = arr[l];
             for (int d = 25; d >= c; --d) {
                 if (l) {
-                    lookup[c][d] = events[nxt[ptr]].first != events[ptr].first ? events[ptr].first : -1;
+                    lookup[c][d] = events[nxt[curr]].first != events[curr].first ? events[curr].first : -1;
                 }
                 if (first[d] == -1) {
                     continue;
                 }
                 const auto& u = node[d][0], &v = node[d][1];
-                const auto& k = (u <= ptr) + (v <= ptr);
-                ptr = k == 2 ? nxt[ptr]
-                    : k == 0 || ptr == u ? prv[ptr]
-                    : ptr;
+                const auto& k = (u <= curr) + (v <= curr);
+                curr = k == 2 ? nxt[curr]
+                    : k == 0 || curr == u ? prv[curr]
+                    : curr;
                 for (const auto& w : {u, v}) {
                     nxt[prv[w]] = nxt[w];
                     prv[nxt[w]] = prv[w];
