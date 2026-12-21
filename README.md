@@ -511,7 +511,7 @@
 4107 | [Count Valid Suffix Sorts I](https://leetcode.com/problems/count-valid-suffix-sorts-i/) |[C++](./C++/count-valid-suffix-sorts-i.cpp)  [Python](./Python/count-valid-suffix-sorts-i.py) | _O(n)_ | _O(n)_ | Medium         | | Freq Table
 4109 | [Count Valid Suffix Sorts II](https://leetcode.com/problems/count-valid-suffix-sorts-ii/) |[C++](./C++/count-valid-suffix-sorts-ii.cpp)  [Python](./Python/count-valid-suffix-sorts-ii.py) | _O(n + m)_ | _O(n + m)_ | Medium         | | Freq Table, `Z-Function`, Prefix Sum, Two Pointers, Sliding Window
 4116 | [Assign Umbrella on Rainy Days](https://leetcode.com/problems/assign-umbrella-on-rainy-days/) |[C++](./C++/assign-umbrella-on-rainy-days.cpp)  [Python](./Python/assign-umbrella-on-rainy-days.py) | _O(n)_ | _O(1)_ | Easy         | | Freq Table
-4140 | [Count Pairs With Equal Digit Sum and Index Gap](https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/) |[C++](./C++/count-pairs-with-equal-digit-sum-and-index-gap.cpp)  [Python](./Python/count-pairs-with-equal-digit-sum-and-index-gap.py) | _O(n)_ | _O(1)_ | Easy         | | Freq Table
+4140 | [Count Pairs With Equal Digit Sum and Index Gap](https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/) |[C++](./C++/count-pairs-with-equal-digit-sum-and-index-gap.cpp)  [Python](./Python/count-pairs-with-equal-digit-sum-and-index-gap.py) | _O(n)_ | _O(1)_ | Medium         | | Freq Table
 4142 | [Smallest Balanced Split Queries](https://leetcode.com/problems/smallest-balanced-split-queries/) |[C++](./C++/smallest-balanced-split-queries.cpp)  [Python](./Python/smallest-balanced-split-queries.py) | _O(n + 26^2 + q)_ | _O(26^2)_ | Hard         | | Hash Table, Doubly Linked List, Precompute
 
 <br/>
