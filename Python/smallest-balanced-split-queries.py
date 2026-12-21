@@ -29,10 +29,10 @@ class Solution(object):
             nxt, prv = [-1]*(len(events)+1), [-1]*(len(events)+1)
             for i in xrange(len(arr)):
                 nxt[arr[i]], prv[arr[(i+1)%len(arr)]] = arr[(i+1)%len(arr)], arr[i]
-            t = (len(arr)-1)//2
-            ptr = arr[t]
+            l = (len(arr)-1)//2
+            ptr = arr[l]
             for d in reversed(xrange(c, 26)):
-                if t:
+                if l:
                     lookup[c][d] = events[ptr][0] if events[nxt[ptr]][0] != events[ptr][0] else -1
                 if first[d] == -1:
                     continue
@@ -42,5 +42,5 @@ class Solution(object):
                 for w in (u, v):
                     nxt[prv[w]], prv[nxt[w]] = nxt[w], prv[w]
                     nxt[w] = prv[w] = -1
-                t -= 1
+                l -= 1
         return [lookup[ord(q[0])-ord('a')][ord(q[1])-ord('a')] for q in queries] 
