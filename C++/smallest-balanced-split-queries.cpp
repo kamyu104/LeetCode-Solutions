@@ -24,8 +24,8 @@ public:
             }
         }
         vector<vector<int>> node(26);
-        for (int j = 0; j < size(events); ++j) {
-            node[events[j].second].emplace_back(j);
+        for (int i = 0; i < size(events); ++i) {
+            node[events[i].second].emplace_back(i);
         }
         vector<vector<int>> lookup(26, vector<int>(26));
         for (int c = 0; c < 26; ++c) { 
