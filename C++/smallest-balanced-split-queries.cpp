@@ -44,7 +44,7 @@ public:
             int ptr = arr[t];
             for (int d = 25; d >= c; --d) {
                 if (t) {
-                    lookup[c][d] = events[nxt[ptr]].first == events[ptr].first ? -1 : events[ptr].first;
+                    lookup[c][d] = events[nxt[ptr]].first != events[ptr].first ? events[ptr].first : -1;
                 }
                 if (first[d] == -1) {
                     continue;
