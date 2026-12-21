@@ -33,7 +33,7 @@ class Solution(object):
             ptr = arr[t]
             for d in reversed(xrange(c, 26)):
                 if t:
-                    lookup[c][d] = -1 if events[nxt[ptr]][0] == events[ptr][0] else events[ptr][0]
+                    lookup[c][d] = events[ptr][0] if events[nxt[ptr]][0] != events[ptr][0] else -1
                 if first[d] == -1:
                     continue
                 u, v = node[d]
