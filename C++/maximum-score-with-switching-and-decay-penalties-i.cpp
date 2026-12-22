@@ -13,7 +13,6 @@ public:
 
         vector<deque<Line>> hulls(3);
         vector<int64_t> base(3), dp(3);
-
         const auto& f = [&](int i, int s) {
             auto& hull = hulls[s];
             const auto& x = static_cast<int64_t>(decay[s]) * i;
