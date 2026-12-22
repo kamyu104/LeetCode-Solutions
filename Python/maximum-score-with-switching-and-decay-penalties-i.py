@@ -4,7 +4,7 @@
 import collections
 
 
-# convex hull trick
+# dp, convex hull trick
 class Solution(object):
     def maxScore(self, events, transitionCost, decay):
         """
