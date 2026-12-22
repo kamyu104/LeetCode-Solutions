@@ -26,7 +26,7 @@ public:
                     }
                 }
             }
-            const Line line(i, (events[i][s] + mx) - (base[s] + i * x));
+            const Line line(i, (mx + events[i][s]) - (base[s] + i * x));
             while (size(hull) >= 2 && !check(hull[size(hull) - 2], hull[size(hull) - 1], line)) {
                 hull.pop_back();
             }
