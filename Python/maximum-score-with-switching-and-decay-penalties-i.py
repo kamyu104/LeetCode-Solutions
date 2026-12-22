@@ -19,7 +19,7 @@ class Solution(object):
         def f(i, s):
             hull, x = hulls[s], decay[s]*i
             base[s] += events[i][s]-x
-            line = (i, ((max(dp[p]-transitionCost[p][s] for p in xrange(3) if p != s) if i else 0)+events[i][s])-(base[s]+i*x))
+            line = (i, ((max(dp[p]-transitionCost[p][s] for p in xrange(len(dp)) if p != s) if i else 0)+events[i][s])-(base[s]+i*x))
             while len(hull) >= 2 and not check(hull[-2], hull[-1], line):
                 hull.pop()
             hull.append(line)
