@@ -20,7 +20,7 @@ public:
             int64_t mx = 0;
             if (i) {
                 mx = numeric_limits<int64_t>::min();
-                for (int p = 0; p < 3; ++p) {
+                for (int p = 0; p < size(dp); ++p) {
                     if (p != s) {
                         mx = max(mx, dp[p] - transitionCost[p][s]);
                     }
