@@ -31,7 +31,7 @@ public:
                 hull.pop_back();
             }
             hull.emplace_back(line);
-            while (size(hull) >= 2 && (hull[0].first * x + hull[0].second) < (hull[1].first * x + hull[1].second)) {
+            while (size(hull) >= 2 && base[s] + (hull[0].first * x + hull[0].second) < base[s] + (hull[1].first * x + hull[1].second)) {
                 hull.pop_front();
             }
             return base[s] + (hull[0].first * x + hull[0].second);
