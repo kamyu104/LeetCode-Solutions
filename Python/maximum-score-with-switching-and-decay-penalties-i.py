@@ -23,7 +23,7 @@ class Solution(object):
             while len(hull) >= 2 and not check(hull[-2], hull[-1], line):
                 hull.pop()
             hull.append(line)
-            while len(hull) >= 2 and hull[0][0]*x+hull[0][1] < hull[1][0]*x+hull[1][1]:
+            while len(hull) >= 2 and base[s]+(hull[0][0]*x+hull[0][1]) < base[s]+(hull[1][0]*x+hull[1][1]):
                 hull.popleft()
             return base[s]+(hull[0][0]*x+hull[0][1])
 
