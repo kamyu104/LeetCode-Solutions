@@ -1,7 +1,7 @@
 // Time:  O(n)
 // Space: O(n)
 
-// convex hull trick
+// dp, convex hull trick
 class Solution {
 public:
     long long maxScore(vector<vector<int>>& events, vector<vector<int>>& transitionCost, vector<int>& decay) {
