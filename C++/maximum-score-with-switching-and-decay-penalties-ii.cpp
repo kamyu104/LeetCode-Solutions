@@ -11,8 +11,8 @@ public:
             return (l1.second - l2.second) * (l3.first - l2.first) < (l2.second - l3.second) * (l2.first - l1.first);
         };
 
-        vector<deque<Line>> hulls(3);
-        vector<int64_t> base(3), dp(3);
+        vector<deque<Line>> hulls(size(decay));
+        vector<int64_t> base(size(decay)), dp(size(decay));
         const auto& f = [&](int i, int s) {
             auto& hull = hulls[s];
             const auto& x = static_cast<int64_t>(decay[s]) * i;
