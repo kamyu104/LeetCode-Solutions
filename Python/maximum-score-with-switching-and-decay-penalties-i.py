@@ -32,3 +32,21 @@ class Solution(object):
         for i in xrange(len(events)):
             dp = [f(i, s) for s in xrange(len(decay))]
         return max(dp)
+
+
+# Time:  O(n^2)
+# Space: O(n)
+# dp
+class Solution2(object):
+    def maxScore(self, events, transitionCost, decay):
+        totals = [[] for _ in xrange(len(decay))]
+        dp = [0]*len(decay)
+        for i in xrange(len(events)):
+            new_dp = []
+            for s in xrange(len(decay)):
+                for j in xrange(i):
+                    totals[s][j] += events[i][s]-decay[s]*(i-j)
+                totals[s].append(events[i][s]+(max(dp[p]-transitionCost[p][s] for p in xrange(len(dp)) if p != s) if i else 0))
+                new_dp.append(max(totals[s]))
+            dp = new_dp
+        return max(dp)
