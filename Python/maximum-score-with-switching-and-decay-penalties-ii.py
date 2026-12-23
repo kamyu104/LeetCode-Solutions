@@ -27,8 +27,8 @@ class Solution(object):
                 hull.popleft()
             return base[s]+(hull[0][0]*x+hull[0][1])
 
-        hulls = [collections.deque() for _ in xrange(3)]
-        base, dp = [0]*3, [0]*3
+        hulls = [collections.deque() for _ in xrange(len(decay))]
+        base, dp = [0]*len(decay), [0]*len(decay)
         for i in xrange(len(events)):
-            dp = [f(i, s) for s in xrange(3)]
+            dp = [f(i, s) for s in xrange(len(decay))]
         return max(dp)
