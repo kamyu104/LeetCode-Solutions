@@ -43,3 +43,35 @@ public:
         return ranges::max(dp);
     }
 };
+
+// Time:  O(n^2)
+// Space: O(n)
+// dp
+class Solution2 {
+public:
+    long long maxScore(vector<vector<int>>& events, vector<vector<int>>& transitionCost, vector<int>& decay) {
+        vector<vector<int64_t>> totals(size(decay));
+        vector<int64_t> dp(size(decay));
+        for (int i = 0; i < static_cast<int>(size(events)); ++i) {
+            vector<int64_t> new_dp(size(decay));
+            for (int s = 0; s < size(decay); ++s) {
+                int64_t mx = 0;
+                if (i) {
+                    mx = numeric_limits<int64_t>::min();
+                    for (int p = 0; p < size(dp); ++p) {
+                        if (p != s) {
+                            mx = max(mx, dp[p] - transitionCost[p][s]);
+                        }
+                    }
+                }
+                for (int j = 0; j < i; ++j) {
+                    totals[s][j] += events[i][s] - static_cast<int64_t>(decay[s]) * (i - j);
+                }
+                totals[s].emplace_back(events[i][s] + mx);
+                new_dp[s] = ranges::max(totals[s]);
+            }
+            dp = move(new_dp);
+        }
+        return ranges::max(dp);
+    }
+};
