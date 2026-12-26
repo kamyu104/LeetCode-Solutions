@@ -3,7 +3,7 @@
 ![Language](https://img.shields.io/badge/language-Python%20%2F%20Modern%20C++-orange.svg)&nbsp;
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE.md)&nbsp;
 ![Update](https://img.shields.io/badge/update-weekly-green.svg)&nbsp;
-![Progress](https://img.shields.io/badge/progress-4143%20%2F%204143-ff69b4.svg)&nbsp;
+![Progress](https://img.shields.io/badge/progress-4152%20%2F%204152-ff69b4.svg)&nbsp;
 [![SayThanks](https://img.shields.io/badge/say-thanks-ff69f4.svg)](https://saythanks.io/to/kamyu104)&nbsp;
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=kamyu104.leetcode.solutions)
 
@@ -254,6 +254,7 @@
 4127 | [Maximum Billboard Revenue](https://leetcode.com/problems/maximum-billboard-revenue/) | [C++](./C++/maximum-billboard-revenue.cpp) [Python](./Python/maximum-billboard-revenue.py) | _O(n)_ | _O(n)_ | Medium | | Prefix Sum, Two Pointers
 4128 | [Weighted Range Sum Queries](https://leetcode.com/problems/weighted-range-sum-queries/) | [C++](./C++/weighted-range-sum-queries.cpp) [Python](./Python/weighted-range-sum-queries.py) | _O(n + qlogn)_ | _O(n)_ | Hard | | BIT, Fenwick Tree
 4136 | [Minimum Operations to Make Array Palindromic](https://leetcode.com/problems/minimum-operations-to-make-array-palindromic/) | [C++](./C++/minimum-operations-to-make-array-palindromic.cpp) [Python](./Python/minimum-operations-to-make-array-palindromic.py) | _O(n)_ | _O(n)_ | Medium | | Coordinate Compression, Union Find
+4149 | [Sum of Subarray Extremum Ratios III](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iii/) | [C++](./C++/sum-of-subarray-extremum-ratios-iii.cpp) [Python](./Python/sum-of-subarray-extremum-ratios-iii.py) | _O(n)_ | _O(1)_ | Medium | | Array
 
 <br/>
 <div align="right">
@@ -356,6 +357,9 @@
 4103 | [Remove Elements by Type and Color](https://leetcode.com/problems/remove-elements-by-type-and-color/) | [C++](./C++/remove-elements-by-type-and-color.cpp) [Python](./Python/remove-elements-by-type-and-color.py) | _O(n)_ | _O(n)_ | Medium | | Stack, Greedy
 4111 | [Count Consistent Subarrays I](https://leetcode.com/problems/count-consistent-subarrays-i/) | [C++](./C++/count-consistent-subarrays-i.cpp) [Python](./Python/count-consistent-subarrays-i.py) | _O(n)_ | _O(n)_ | Easy | | Mono Stack, Brute Force
 4114 | [Count Consistent Subarrays II](https://leetcode.com/problems/count-consistent-subarrays-ii/) | [C++](./C++/count-consistent-subarrays-ii.cpp) [Python](./Python/count-consistent-subarrays-ii.py) | _O(n)_ | _O(n)_ | Hard | | Mono Stack
+4144 | [Sum of Subarray Extremum Ratios I](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-i/) | [C++](./C++/sum-of-subarray-extremum-ratios-i.cpp) [Python](./Python/sum-of-subarray-extremum-ratios-i.py) | _O(nlogn)_ | _O(n)_ | Easy | | Brute Force, Prefix Sum, Binary Search, Stack
+4147 | [Sum of Subarray Extremum Ratios II](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-ii/) | [C++](./C++/sum-of-subarray-extremum-ratios-ii.cpp) [Python](./Python/sum-of-subarray-extremum-ratios-ii.py) | _O(nlogn)_ | _O(n)_ | Hard | | Prefix Sum, Binary Search, Stack
+4151 | [Sum of Subarray Extremum Ratios IV](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iv/) | [C++](./C++/sum-of-subarray-extremum-ratios-iv.cpp) [Python](./Python/sum-of-subarray-extremum-ratios-iv.py) | _O(rlogn)_ | _O(r)_ | Hard | | Math, Mono Stack, Union Find, Array-Based Linked List
 
 <br/>
 <div align="right">
@@ -513,6 +517,8 @@
 4116 | [Assign Umbrella on Rainy Days](https://leetcode.com/problems/assign-umbrella-on-rainy-days/) |[C++](./C++/assign-umbrella-on-rainy-days.cpp)  [Python](./Python/assign-umbrella-on-rainy-days.py) | _O(n)_ | _O(1)_ | Easy         | | Freq Table
 4140 | [Count Pairs With Equal Digit Sum and Index Gap](https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/) |[C++](./C++/count-pairs-with-equal-digit-sum-and-index-gap.cpp)  [Python](./Python/count-pairs-with-equal-digit-sum-and-index-gap.py) | _O(n)_ | _O(1)_ | Medium         | | Freq Table
 4142 | [Smallest Balanced Split Queries](https://leetcode.com/problems/smallest-balanced-split-queries/) |[C++](./C++/smallest-balanced-split-queries.cpp)  [Python](./Python/smallest-balanced-split-queries.py) | _O(n + 26^2 + q)_ | _O(26^2)_ | Hard         | | Hash Table, Doubly Linked List, Precompute
+4145 | [Count Subarrays With Exactly Two Equal Endpoints](https://leetcode.com/problems/count-subarrays-with-exactly-two-equal-endpoints/) |[C++](./C++/count-subarrays-with-exactly-two-equal-endpoints.cpp)  [Python](./Python/count-subarrays-with-exactly-two-equal-endpoints.py) | _O(n)_ | _O(n)_ | Medium         | | Hash Table
+4148 | [Total Character Score](https://leetcode.com/problems/total-character-score/) |[C++](./C++/total-character-score.cpp)  [Python](./Python/total-character-score.py) | _O(n + 26)_ | _O(26)_ | Easy         | | Freq Table
 
 <br/>
 <div align="right">
@@ -1094,6 +1100,9 @@
 4133 | [Longest Mirror Subsequence](https://leetcode.com/problems/longest-mirror-subsequence/) | [C++](./C++/longest-mirror-subsequence.cpp) [Python](./Python/longest-mirror-subsequence.py) | _O(n^3 * r / 64)_ | _O(n^2 * r / 64)_ | Hard | | Prefix Sum, DP, Bitmasks
 4138 | [Minimum Operations to Achieve at Least K Peaks II](https://leetcode.com/problems/minimum-operations-to-achieve-at-least-k-peaks-ii/) | [C++](./C++/minimum-operations-to-achieve-at-least-k-peaks-ii.cpp) [Python](./Python/minimum-operations-to-achieve-at-least-k-peaks-ii.py) | _O(n * k^3)_ | _O(n * k)_ | Hard | 🔒 | DP
 4141 | [Longest Subsequence With Prime Differences II](https://leetcode.com/problems/longest-subsequence-with-prime-differences-ii/) | [C++](./C++/longest-subsequence-with-prime-differences-ii.cpp) [Python](./Python/longest-subsequence-with-prime-differences-ii.py) | precompute: _O(MAX_NUM)_<br>runtime: _O(log(MAX_NUM) + n * min(d, r / logr))_ | _O(MAX_NUM)_ | Medium | | Number Theory, `Linear Sieve of Eratosthenes`, Binary Search, DP
+4146 | [Maximum Score With Switching and Decay Penalties I](https://leetcode.com/problems/maximum-score-with-switching-and-decay-penalties-i/) | [C++](./C++/maximum-score-with-switching-and-decay-penalties-i.cpp) [Python](./Python/maximum-score-with-switching-and-decay-penalties-i.py) | _O(n)_ | _O(n)_ | Medium | | DP, Convex Hull Trick
+4150 | [Count Good Arrays](https://leetcode.com/problems/count-good-arrays/) | [C++](./C++/count-good-arrays.cpp) [Python](./Python/count-good-arrays.py) | _O(n * r)_ | _O(r)_ | Medium | | DP
+4152 | [Maximum Score With Switching and Decay Penalties II](https://leetcode.com/problems/maximum-score-with-switching-and-decay-penalties-ii/) | [C++](./C++/maximum-score-with-switching-and-decay-penalties-ii.cpp) [Python](./Python/maximum-score-with-switching-and-decay-penalties-ii.py) | _O(n)_ | _O(n)_ | Hard | 🔒 | DP, Convex Hull Trick
 
 <br/>
 <div align="right">
