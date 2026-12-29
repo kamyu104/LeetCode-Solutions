@@ -6,9 +6,10 @@ class Solution {
 public:
     long long countSubarrays(vector<int>& nums) {
         int64_t result = 0;
-        vector<tuple<int, int, int64_t>> dp;
+        using T = tuple<int, int, int64_t>;
+        vector<T> dp;
         for (const auto& x : nums) {
-            vector<tuple<int, int, int64_t>> new_dp = {{x, x, 1}};
+            vector<T> new_dp = {{x, x, 1}};
             for (const auto& [a, g, c] : dp) {
                 const auto& na = a & x, &ng = gcd(g, x);
                 if (na == get<0>(new_dp.back()) && ng == get<1>(new_dp.back()) ) {
