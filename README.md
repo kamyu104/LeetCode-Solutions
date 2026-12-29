@@ -3,7 +3,7 @@
 ![Language](https://img.shields.io/badge/language-Python%20%2F%20Modern%20C++-orange.svg)&nbsp;
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE.md)&nbsp;
 ![Update](https://img.shields.io/badge/update-weekly-green.svg)&nbsp;
-![Progress](https://img.shields.io/badge/progress-4152%20%2F%204152-ff69b4.svg)&nbsp;
+![Progress](https://img.shields.io/badge/progress-4156%20%2F%204156-ff69b4.svg)&nbsp;
 [![SayThanks](https://img.shields.io/badge/say-thanks-ff69f4.svg)](https://saythanks.io/to/kamyu104)&nbsp;
 ![Visitors](https://visitor-badge.laobi.icu/badge?page_id=kamyu104.leetcode.solutions)
 
@@ -95,6 +95,7 @@
 3950 | [Exactly One Consecutive Set Bits Pair](https://leetcode.com/problems/exactly-one-consecutive-set-bits-pair/) | [C++](./C++/exactly-one-consecutive-set-bits-pair.cpp) [Python](./Python/exactly-one-consecutive-set-bits-pair.py) | _O(1)_ | _O(1)_ | Easy | | Bit Manipulation
 4005 | [Minimum Operations to Make Array Equal III](https://leetcode.com/problems/minimum-operations-to-make-array-equal-iii/) | [C++](./C++/minimum-operations-to-make-array-equal-iii.cpp) [Python](./Python/minimum-operations-to-make-array-equal-iii.py) | _O(nlogr)_ | _O(n)_ | Hard | 🔒 | Freq Table, Bit Manipulation
 4092 | [Binary Digit Score](https://leetcode.com/problems/binary-digit-score/) | [C++](./C++/binary-digit-score.cpp) [Python](./Python/binary-digit-score.py) | _O(1)_ | _O(1)_ | Easy | | Bit Manipulation
+4153 | [Maximum Reachable Level](https://leetcode.com/problems/maximum-reachable-level/) | [C++](./C++/maximum-reachable-level.cpp) [Python](./Python/maximum-reachable-level.py) | _O(1)_ | _O(1)_ | Easy | | Math
 
 <br/>
 <div align="right">
@@ -255,6 +256,7 @@
 4128 | [Weighted Range Sum Queries](https://leetcode.com/problems/weighted-range-sum-queries/) | [C++](./C++/weighted-range-sum-queries.cpp) [Python](./Python/weighted-range-sum-queries.py) | _O(n + qlogn)_ | _O(n)_ | Hard | | BIT, Fenwick Tree
 4136 | [Minimum Operations to Make Array Palindromic](https://leetcode.com/problems/minimum-operations-to-make-array-palindromic/) | [C++](./C++/minimum-operations-to-make-array-palindromic.cpp) [Python](./Python/minimum-operations-to-make-array-palindromic.py) | _O(n)_ | _O(n)_ | Medium | | Coordinate Compression, Union Find
 4149 | [Sum of Subarray Extremum Ratios III](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iii/) | [C++](./C++/sum-of-subarray-extremum-ratios-iii.cpp) [Python](./Python/sum-of-subarray-extremum-ratios-iii.py) | _O(n)_ | _O(1)_ | Medium | | Array
+4156 | [Number of Subarrays With Bitwise AND Equal to GCD II](https://leetcode.com/problems/number-of-subarrays-with-bitwise-and-equal-to-gcd-ii/) | [C++](./C++/number-of-subarrays-with-bitwise-and-equal-to-gcd-ii.cpp) [Python](./Python/number-of-subarrays-with-bitwise-and-equal-to-gcd-ii.py) | _O((nlogr + q) * logn)_ | _O(n + q)_ | Hard | | Difference Array, BIT, Fenwick Tree
 
 <br/>
 <div align="right">
@@ -1103,6 +1105,7 @@
 4146 | [Maximum Score With Switching and Decay Penalties I](https://leetcode.com/problems/maximum-score-with-switching-and-decay-penalties-i/) | [C++](./C++/maximum-score-with-switching-and-decay-penalties-i.cpp) [Python](./Python/maximum-score-with-switching-and-decay-penalties-i.py) | _O(n)_ | _O(n)_ | Medium | | DP, Convex Hull Trick
 4150 | [Count Good Arrays](https://leetcode.com/problems/count-good-arrays/) | [C++](./C++/count-good-arrays.cpp) [Python](./Python/count-good-arrays.py) | _O(n * r)_ | _O(r)_ | Medium | | DP
 4152 | [Maximum Score With Switching and Decay Penalties II](https://leetcode.com/problems/maximum-score-with-switching-and-decay-penalties-ii/) | [C++](./C++/maximum-score-with-switching-and-decay-penalties-ii.cpp) [Python](./Python/maximum-score-with-switching-and-decay-penalties-ii.py) | _O(n)_ | _O(n)_ | Hard | 🔒 | DP, Convex Hull Trick
+4155 | [Number of Subarrays With Bitwise AND Equal to GCD I](https://leetcode.com/problems/number-of-subarrays-with-bitwise-and-equal-to-gcd-i/) | [C++](./C++/number-of-subarrays-with-bitwise-and-equal-to-gcd-i.cpp) [Python](./Python/number-of-subarrays-with-bitwise-and-equal-to-gcd-i.py) | _O(nlogr)_ | _O(logr)_ | Medium | | DP
 
 <br/>
 <div align="right">
@@ -1242,6 +1245,7 @@
 4093 | [Maximize Sum After At Most K Digit Rearrangements](https://leetcode.com/problems/maximize-sum-after-at-most-k-digit-rearrangements/) | [C++](./C++/maximize-sum-after-at-most-k-digit-rearrangements.cpp) [Python](./Python/maximize-sum-after-at-most-k-digit-rearrangements.py) | _O(n)_ | _O(n)_ | Medium | | Greedy, Quick Select, Sort
 4098 | [Minimize the Maximum Value of GCD-Connected Array](https://leetcode.com/problems/minimize-the-maximum-value-of-gcd-connected-array/) | [C++](./C++/minimize-the-maximum-value-of-gcd-connected-array.cpp) [Python](./Python/minimize-the-maximum-value-of-gcd-connected-array.py) | precompute: _O(sqrt(r))_<br>runtime: _O(sqrt(n) / logn)_ | _O(sqrt(r))_ | Medium | | Number Theory, `Linear Sieve of Eratosthenes`, Greedy
 4121 | [Minimum Cost to Make All Array Elements Equal](https://leetcode.com/problems/minimum-cost-to-make-all-array-elements-equal/) | [C++](./C++/minimum-cost-to-make-all-array-elements-equal.cpp) [Python](./Python/minimum-cost-to-make-all-array-elements-equal.py) | _O(n)_ | _O(1)_ | Medium | | Greedy
+4154 | [Permutation Difference Between Two Strings II](https://leetcode.com/problems/permutation-difference-between-two-strings-ii/) | [C++](./C++/permutation-difference-between-two-strings-ii.cpp) [Python](./Python/permutation-difference-between-two-strings-ii.py) | _O(n + 26)_ | _O(26)_ | Medium | | Freq Table, Greedy
 
 <br/>
 <div align="right">
